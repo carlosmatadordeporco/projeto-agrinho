@@ -45,4 +45,4 @@ O projeto foi desenvolvido com foco no programa **Agrinho 2026**, abordando:
 
 ## 👨‍💻 Desenvolvido por
 
-Seu Nome Aqui
+Carlos Felipe Ambrosio Bellato
